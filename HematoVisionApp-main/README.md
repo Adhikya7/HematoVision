@@ -30,7 +30,7 @@ HematoVision is an image classification project that uses transfer learning with
 
 
 ##Model Performance
-- Approximately 80% classification accuracy.
+- Approximately 90% classification accuracy.
 
 
 
