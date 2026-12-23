@@ -1,42 +1,82 @@
 # HematoVision
-Blood cells are vital components of our body, playing essential roles in immunity, oxygen transport, and clotting. Understanding different types of blood cells is crucial for diagnosing various medical conditions. Here we built a model that classifies blood cells based on Transfer Learning. 
 
-# HematoVision
-Blood cells are vital components of our body, playing essential roles in immunity, oxygen transport, and clotting. Understanding different types of blood cells is crucial for diagnosing various medical conditions. Here we built a model that classifies blood cells based on Transfer Learning. 
- 
-##Advanced Blood Cell Classification Using Transfer Learning
+### Advanced Blood Cell Classification Using Transfer Learning
 
+## Overview
 
+HematoVision is a deep learning-based image classification application that uses transfer learning with MobileNetV2 to classify different types of blood cells from microscopic images. The application provides a Flask-based web interface where users can upload blood cell images and obtain automated classification results.
 
+## Features
 
-Overview :
-HematoVision is an image classification project that uses transfer learning with MobileNetV2 to classify different types of blood cells from microscopic images.
+- Automated blood cell image classification
+- Transfer learning using MobileNetV2
+- Image preprocessing and prediction
+- Interactive Flask-based web interface
+- Image upload and classification results
 
+## Technologies Used
 
-
-
-##Technologies Used
 - Python
-- TensorFlow & Keras
+- TensorFlow
+- Keras
 - MobileNetV2
 - Flask
 - NumPy
 
+## Dataset
 
+The model was trained using microscopic blood cell images for automated blood cell classification through transfer learning.
 
+## Model Architecture
 
-##Features
-- Blood cell image classification
-- Image upload interface
-- Automated prediction using a trained model
+HematoVision uses MobileNetV2 as the base model for transfer learning, leveraging pretrained features to classify blood cell images efficiently.
 
+## Project Workflow
 
+1. The user uploads a microscopic blood cell image.
+2. The uploaded image undergoes preprocessing.
+3. The preprocessed image is passed to the trained model.
+4. The model predicts the blood cell category.
+5. The classification result is displayed through the web interface.
 
-##Model Performance
-- Approximately 90% classification accuracy.
+## Installation and Setup
 
+### 1. Clone the repository
 
+```bash
+git clone https://github.com/Adhikya7/HematoVision.git
+cd HematoVision/HematoVisionApp-main
+```
 
-##Installation & Usage
-Instructions for installing dependencies and running the Flask application.
+### 2. Install dependencies
+
+```bash
+pip install tensorflow flask numpy pillow
+```
+
+### 3. Run the application
+
+```bash
+python app.py
+```
+
+Open the local URL displayed in the terminal to access the application.
+
+## Usage
+
+1. Open the web application.
+2. Upload a blood cell image.
+3. Submit the image for classification.
+4. View the predicted blood cell category.
+
+## Disclaimer
+
+This project is developed for educational and research purposes and is not intended for clinical diagnosis.
+
+## Author
+
+**Payyavala Adhikya**
+
+[GitHub Profile](https://github.com/Adhikya7)
+
 
